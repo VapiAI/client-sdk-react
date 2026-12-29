@@ -108,7 +108,7 @@ jobs:
           retention-days: 1
 
   test-widget:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: build-widget
     steps:
       - uses: actions/checkout@v4
